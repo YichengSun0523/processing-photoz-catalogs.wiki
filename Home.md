@@ -1,6 +1,6 @@
 # Welcome to the processing-phtoz-catalogs wiki
 
-Here are some information and physical features extracted from the catalogs in Zou+ 2022 <https://ui.adsabs.harvard.edu/abs/2022RAA....22f5001Z/abstract>
+Here are some information and physical features extracted from the catalogs in Zou+ 2022 <https://ui.adsabs.harvard.edu/abs/2022RAA....22f5001Z/abstract> & Siudek et al 2024 value-added DESI catalog: <https://www.aanda.org/articles/aa/pdf/2024/11/aa51761-24.pdf>
 
 ## Fundamental Properties
 
@@ -46,3 +46,12 @@ To examine individual galaxies in details, we pick out top 100 massive galaxies 
 ![alt text](<masses of top100 massive galaxies.png>)
 ![alt text](<redshifts of top100 massive galaxies.png>)
 Since the galaxies with specz's are a subset of those with photoz's, the top 100 massive galaxies with specz's are less heavy than those with photoz's, as is shown in the first histogram.
+
+## Value-added catalog from Siudek et al. 2024
+
+The Siudek et al. 2024 paper provided a new catalog which revised the way of estimating the stellar mass. So we cross compared the mass in this value-added catalog (hereinafter referred to as vad) and catalogs from Zou+ 2022.
+
+We did this with a matching radius of 1'', and the result shows 743544 out of 1337250 objects in vad are also in zou's catalog. This is actually very close to the table in Siudek et al. paper, and the reason for this difference might be that they were comparing with Zou et al. 2024, not 2022.
+![alt text](<number of matched objects in the cross compare.png>)
+![alt text](<table in Siudek et al. 2024.png>)
+![alt text](<Cross Compare Result.png>)
