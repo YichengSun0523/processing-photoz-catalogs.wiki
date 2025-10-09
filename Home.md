@@ -51,7 +51,12 @@ Since the galaxies with specz's are a subset of those with photoz's, the top 100
 
 The Siudek et al. 2024 paper provided a new catalog which revised the way of estimating the stellar mass. So we cross compared the mass in this value-added catalog (hereinafter referred to as vad) and catalogs from Zou+ 2022.
 
-We did this with a matching radius of 1'', and the result shows 743544 out of 1337250 objects in vad are also in zou's catalog. This is actually very close to the table in Siudek et al. paper, and the reason for this difference might be that they were comparing with Zou et al. 2024, not 2022.
+We did this with a matching radius of 1'', and the result shows 743544 out of 1337250 objects (Later I added the condition that m_matched>0, and reduce the matching radius to 0.01, this number declines to 679125) in vad are also in zou's catalog. This is actually very close to the table in Siudek et al. paper, and the reason for this difference might be that they were comparing with Zou et al. 2024, not 2022.
 ![alt text](<number of matched objects in the cross compare.png>)
 ![alt text](<table in Siudek et al. 2024.png>)
 ![alt text](<Cross Compare Result.png>)
+
+To look into the details regarding the bias between Zou's catalog and this vad, we divide the matched data into 10 redshift bins again. The redshifts in Zou's catalog are used to determine which bin this object is in. By doing this, we plot 10 scatter plots in all, and we also compute the statistical properties (best linear fit, pearson's r, median difference). When we focus on only those galaxies with M>10^10, the linear fit shows considerable bias, but the median differance and NMAD are still acceptable. This is because the linear fit and the expected y=x intersects at approximately x=10, where our data lies in.
+![alt text](<plot_cross match\stat_properties(1).png>)
+![alt text](<plot_cross match\stat_properties(2).png>)
+![alt text](<plot_cross match\z-bin 0.0-0.1.png>)
