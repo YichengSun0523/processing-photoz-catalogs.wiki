@@ -2,6 +2,8 @@
 
 Here are some information and physical features extracted from the catalogs in Zou+ 2022 <https://ui.adsabs.harvard.edu/abs/2022RAA....22f5001Z/abstract> & Siudek et al 2024 value-added DESI catalog: <https://www.aanda.org/articles/aa/pdf/2024/11/aa51761-24.pdf>
 
+The main purpose of this project is to correct the stellar masses in Zou's catalog with those in Siudek's value-added-catalog and assign the central blackhole masses to them.
+
 ## Fundamental Properties
 
 We check some properties described in the paper.
@@ -51,12 +53,26 @@ Since the galaxies with specz's are a subset of those with photoz's, the top 100
 
 The Siudek et al. 2024 paper provided a new catalog which revised the way of estimating the stellar mass. So we cross compared the mass in this value-added catalog (hereinafter referred to as vad) and catalogs from Zou+ 2022.
 
+Before that, we also examine the distribution in redshift and stellar mass for galaxies in this value-added catalog
+
+![alt text](<Redshift Distribution of vad.png>)
+![alt text](<Stellar Mass Distribution of vad.png>)
+
 We did this with a matching radius of 1'', and the result shows 743544 out of 1337250 objects (Later I added the condition that m_matched>0, and reduce the matching radius to 0.01, this number declines to 679125) in vad are also in zou's catalog. This is actually very close to the table in Siudek et al. paper, and the reason for this difference might be that they were comparing with Zou et al. 2024, not 2022.
 ![alt text](<number of matched objects in the cross compare.png>)
 ![alt text](<table in Siudek et al. 2024.png>)
 ![alt text](<Cross Compare Result.png>)
 
 To look into the details regarding the bias between Zou's catalog and this vad, we divide the matched data into 10 redshift bins again. The redshifts in Zou's catalog are used to determine which bin this object is in. By doing this, we plot 10 scatter plots in all, and we also compute the statistical properties (best linear fit, pearson's r, median difference). When we focus on only those galaxies with M>10^10, the linear fit shows considerable bias, but the median differance and NMAD are still acceptable. This is because the linear fit and the expected y=x intersects at approximately x=10, where our data lies in.
-![alt text](<plot_cross match\stat_properties(1).png>)
-![alt text](<plot_cross match\stat_properties(2).png>)
-![alt text](<plot_cross match\z-bin 0.0-0.1.png>)
+![alt text](<plot_cross match\All bins.png>)
+
+I also plotted the statistical properties including the median difference, nmad and the number of pairs of data as a function of redshift and mass. Here are the results:
+![alt text](<plot_cross match\Statistical Properties.png>)
+
+The result basically shows that at lower redshifts and larger masses, the difference between two catalogs are smaller.
+
+The questions right now are:
+
+1. how to measure "how good" our correction for these masses in Zou's catalog is?
+
+2. how to estimate the blackhole mass based on the galaxy stellar mass in different redshift ranges? And how to visualize it? (George 2023 <https://doi.org/10.1051/0004-6361/202345924> Amy & Marta 2015 <https://iopscience.iop.org/article/10.1088/0004-637X/813/2/82> )
