@@ -64,7 +64,8 @@ We did this with a matching radius of 1'', and the result shows 743544 out of 13
 ![alt text](<Cross Compare Result.png>)
 
 To look into the details regarding the bias between Zou's catalog and this vad, we divide the matched data into 10 redshift bins again. The redshifts in Zou's catalog are used to determine which bin this object is in. By doing this, we plot 10 scatter plots in all, and we also compute the statistical properties (best linear fit, pearson's r, median difference). When we focus on only those galaxies with M>10^10, the linear fit shows considerable bias, but the median differance and NMAD are still acceptable. This is because the linear fit and the expected y=x intersects at approximately x=10, where our data lies in.
-![alt text](<plot_cross match/All bins.png>)
+![alt text](<plot_cross match/mass-mass plot/All bins.png>)
+![alt text](<plot_cross match/difference-mass plot/All bins.png>)
 
 I also plotted the statistical properties including the median difference, nmad and the number of pairs of data as a function of redshift and mass. Here are the results:
 ![alt text](<plot_cross match/Statistical Properties.png>)
