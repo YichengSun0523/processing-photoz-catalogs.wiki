@@ -72,6 +72,16 @@ I also plotted the statistical properties including the median difference, nmad 
 
 The result basically shows that at lower redshifts and larger masses, the difference between two catalogs are smaller.
 
+To understand what caused these differences, I examined the difference in redshifts in both catalogs and the correlation between the difference in redshift and the difference in mass.
+
+![alt text](<plot_cross match/z/z compare.png>)
+![alt text](<plot_cross match/z/δz.png>)
+![alt text](<plot_cross match/δz-δm correlation.png>)
+
+The correlation plot has r=0.53.
+
+It seems that the stellar mass is influenced by the redshift. Siudek's method is to use COSMOS result, which is reliable but small in size, while Zou's method is to fit the SED  to get the photoz.
+
 The questions right now are:
 
 1. how to measure "how good" our correction for these masses in Zou's catalog is?
