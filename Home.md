@@ -86,4 +86,8 @@ The questions right now are:
 
 1. how to measure "how good" our correction for these masses in Zou's catalog is?
 
-2. how to estimate the blackhole mass based on the galaxy stellar mass in different redshift ranges? And how to visualize it? (George 2023 <https://doi.org/10.1051/0004-6361/202345924> Amy & Marta 2015 <https://iopscience.iop.org/article/10.1088/0004-637X/813/2/82> )
+2. how to estimate the blackhole mass based on the galaxy stellar mass in different redshift ranges? And how to visualize it? (George 2023 <https://doi.org/10.1051/0004-6361/202345924> Amy & Marta 2015 <https://iopscience.iop.org/article/10.1088/0004-637X/813/2/82>): Draw a random blackhole mass from the empirical relation(Mc.Connell & Ma 2013 <https://iopscience.iop.org/article/10.1088/0004-637X/764/2/184>), considering scatter. Synthesize a black hole mass distribution from this. Now the problem for this approach is how to get the bulge mass?
+
+If we simply use the stellar mass as the bulge mass, then we have this histogram:
+![alt text](<black hole masses.png>)
+To get the bulge mass, we typically need the spatial distribution of radiation, which is not included in the catalogs.
