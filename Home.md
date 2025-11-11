@@ -75,8 +75,8 @@ The result basically shows that at lower redshifts and larger masses, the differ
 To understand what caused these differences, I examined the difference in redshifts in both catalogs and the correlation between the difference in redshift and the difference in mass.
 
 ![alt text](<plot_cross match/z/z compare.png>)
-![alt text](<plot_cross match/z/δz.png>)
-![alt text](<plot_cross match/δz-δm correlation.png>)
+![alt text](<plot_cross match/z/delta z.png>)
+![alt text](<plot_cross match/delta z-delta m correlation.png>)
 
 The correlation plot has r=0.53.
 
