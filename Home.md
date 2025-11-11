@@ -90,4 +90,14 @@ The questions right now are:
 
 If we simply use the stellar mass as the bulge mass, then we have this histogram:
 ![alt text](<black hole masses.png>)
+
 To get the bulge mass, we typically need the spatial distribution of radiation, which is not included in the catalogs.
+
+However, in the regime of M_stellar>10^10*M_solar, most of the masses are in the bulge. So this approximation is still reasonable under this condition.
+
+Next we examine the stellar mass distribution, stellar mass and black hole mass scatter plots for comparison.
+![alt text](<stellar mass distribution compare.png>)
+![alt text](<stellar masses scatter.png>)
+![alt text](<black hole masses scatter.png>)
+
+It seems that the intrinsic scatter in M_BH-M_bulge relation has blurred the scatter plot for stellar masses, but has not influenced the statistical properties very much because of the large number of samples.
