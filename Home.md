@@ -101,3 +101,8 @@ Next we examine the stellar mass distribution, stellar mass and black hole mass 
 ![alt text](<black hole masses scatter.png>)
 
 It seems that the intrinsic scatter in M_BH-M_bulge relation has blurred the scatter plot for stellar masses, but has not influenced the statistical properties very much because of the large number of samples.
+
+Even when we are looking at a relatively small bin of mass (here from 11 to 11.1), there are still enough data (9448 galaxies) to make the black hole mass distribution look like a log-normal one. So as long as the average value for both catalogs agree, the black hole mass distribution would agree.
+
+![alt text](<stellar masses (small bin).png>)
+![alt text](<black hole masses (small bin).png>)
