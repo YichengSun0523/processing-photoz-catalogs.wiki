@@ -110,3 +110,6 @@ Even when we are looking at a relatively small bin of mass (here from 11 to 11.1
 By checking the non-normalized distribution plot, we can also find that the number inside that bin is close for both catalog, resulting in a similar black hole distribution when we sum up the contribution from all bins.
 ![alt text](<stellar masses (small bin, not normalized).png>)
 ![alt text](<black hole masses (small bin, not normalized).png>)
+
+We can also combine the two catalogs by using the best non-biased estimation, assuming no systematic bias (which is justified by the fact that the overall distribution is not off by a large degree):
+![alt text](<Stellar Mass Distribution (best non-biased estimation).png>)
